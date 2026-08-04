@@ -1,0 +1,23 @@
+container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: lightblue; /* blue background */
+  border-radius: 10px;
+  font-family: Arial;
+}
+
+input, button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
